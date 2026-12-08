@@ -1,0 +1,5 @@
+/target
+
+# Character artwork is not distributed with this repository (see assets/slime/README.md).
+/assets/slime/*.png
+/assets/planche.png

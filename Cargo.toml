@@ -1,0 +1,27 @@
+[package]
+name = "slime-sama"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.88"
+description = "A slime companion for your Linux terminal and desktop: fixes typos, reacts in Japanese, and eats your windows."
+license = "MIT"
+repository = "https://github.com/Toky245/slime-sama"
+readme = "README.md"
+keywords = ["terminal", "desktop-pet", "wayland", "hyprland", "kitty"]
+categories = ["command-line-utilities"]
+exclude = ["assets/slime/*.png", "assets/planche.png"]
+
+[dependencies]
+strsim = "0.11.1"
+base64 = "0.22"
+crossterm = { version = "0.29", default-features = false }
+libc = "0.2"
+image = { version = "0.25", default-features = false, features = ["png"] }
+viuer = { version = "0.11.0", features = ["print-file", "icy_sixel"] }
+smithay-client-toolkit = "0.21.1"
+ab_glyph = "0.2.32"
+x11rb = { version = "0.14.0", features = ["shape", "cursor", "resource_manager"] }
+
+[profile.release]
+strip = true
+lto = true
