@@ -6,6 +6,7 @@ rust-version = "1.88"
 description = "A slime companion for your Linux terminal and desktop: fixes typos, reacts in Japanese, and eats your windows."
 license = "MIT"
 repository = "https://github.com/Toky245/slime-sama"
+homepage = "https://slime-sama.vercel.app/"
 readme = "README.md"
 keywords = ["terminal", "desktop-pet", "wayland", "hyprland", "kitty"]
 categories = ["command-line-utilities"]

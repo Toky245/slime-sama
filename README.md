@@ -9,6 +9,8 @@ It fixes your typos, answers back in Japanese, reacts to what you do, and eats y
 ![Linux](https://img.shields.io/badge/Linux-Wayland%20%7C%20X11-blue?logo=linux&logoColor=white)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
+**[Website and live demo: slime-sama.vercel.app](https://slime-sama.vercel.app/)**
+
 ![The desktop slime is held over a terminal window, eats it, then gives it back](assets/demo.gif)
 
 </div>
