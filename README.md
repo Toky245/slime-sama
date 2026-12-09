@@ -3,11 +3,13 @@
 # slime-sama
 
 **A slime companion for your Linux terminal and desktop.**
-It fixes your typos, judges you in Japanese, reacts to what you do — and eats your windows.
+It fixes your typos, answers back in Japanese, reacts to what you do, and eats your windows.
 
 ![Rust](https://img.shields.io/badge/Rust-2024-orange?logo=rust)
 ![Linux](https://img.shields.io/badge/Linux-Wayland%20%7C%20X11-blue?logo=linux&logoColor=white)
 ![License](https://img.shields.io/badge/license-MIT-green)
+
+![The desktop slime is held over a terminal window, eats it, then gives it back](assets/demo.gif)
 
 </div>
 
@@ -16,7 +18,7 @@ It fixes your typos, judges you in Japanese, reacts to what you do — and eats 
 slime-sama comes in two parts that talk to each other:
 
 - **In the terminal**, a slime pops up next to your prompt. It suggests the command you meant to type, celebrates your commits, panics at `rm -rf` and gets grumpy when you keep failing. In kitty and Ghostty it is animated.
-- **On the desktop**, a slime lives on top of your windows. Grab it, throw it, poke it — and feed it your windows.
+- **On the desktop**, a slime lives on top of your windows. Grab it, throw it, poke it, and feed it your windows.
 
 Every line comes in Japanese, with romaji and a French or English translation picked from your locale:
 
@@ -27,9 +29,8 @@ $ blorp
   "Hmm…? That command doesn't exist, y'know?"
 ```
 
-> [!NOTE]
-> slime-sama ships **no character artwork**. Bring your own set of 29 transparent PNG faces —
-> see [assets/slime/README.md](assets/slime/README.md) for the expected file names.
+The slime is drawn from a set of 29 transparent PNG faces that you provide. The expected file names are listed in
+[assets/slime/README.md](assets/slime/README.md).
 
 ## Features
 
@@ -62,10 +63,10 @@ It drops from the top of the screen, then mostly minds its own business: breathi
 | You… | It… |
 |---|---|
 | **hover it** | turns your cursor into a hand, and sometimes notices you looking |
-| **click it** | reacts — poke too often and it gets annoyed, angry, then turns its back on you |
+| **click it** | reacts: poke too often and it gets annoyed, angry, then turns its back on you |
 | **drag it** | gets grabbed (closed hand); shake it and it gets dizzy, release while moving to throw it |
 | **right-click it** | waves goodbye and leaves |
-| **hold it still over a window** | asks 「これ、食べていい？」 *(can I eat it?)* — release it and it sucks the window in |
+| **hold it still over a window** | asks 「これ、食べていい？」 *(can I eat it?)*; release it and it sucks the window in |
 | **click it while it's full** | spits the window back out, right where it was |
 | **take a screenshot** | strikes a pose: king, hat, sparkles |
 | **run commands in the terminal** | hops along and mirrors the terminal slime's face |
@@ -73,7 +74,7 @@ It drops from the top of the screen, then mostly minds its own business: breathi
 
 #### Predator mode
 
-On **Hyprland**, the window shrinks and slides into the slime while it inflates and trembles. Later it grows back out of the slime to its exact original place — tiled windows are re-tiled. The slime gets bigger with every meal (3 windows max) and burps them back after a minute or so.
+On **Hyprland**, the window shrinks and slides into the slime while it inflates and trembles. Later it grows back out of the slime to its exact original place; tiled windows are re-tiled. The slime gets bigger with every meal (3 windows max) and burps them back after a minute or so.
 
 On **KDE Plasma 6**, eaten windows are minimized through a KWin script and restored the same way.
 
@@ -101,7 +102,7 @@ echo 'eval "$(slime-sama init zsh)"' >> ~/.zshrc
 
 zsh gets every reaction. bash gets typo correction and greetings: `eval "$(slime-sama init bash)"`.
 
-Animations need kitty or Ghostty; other terminals show a still image.
+It works best in kitty, where the slime is fully animated. Ghostty is animated too; other terminals show a still image.
 
 ### Desktop
 
@@ -138,11 +139,11 @@ slime-sama desktop           run the desktop slime
 
 | Desktop | Desktop slime | Predator mode |
 |---|---|---|
-| Hyprland | ✅ Wayland layer-shell | ✅ animated |
-| KDE Plasma 6 | ✅ Wayland layer-shell | ✅ minimize / restore |
-| Sway and other wlroots compositors | ✅ Wayland layer-shell | — |
-| GNOME | ✅ through XWayland | — |
-| X11 sessions | ✅ | — |
+| Hyprland | <img src="assets/yes.svg" width="16" height="16" alt="Yes"> Wayland layer-shell | <img src="assets/yes.svg" width="16" height="16" alt="Yes"> animated |
+| KDE Plasma 6 | <img src="assets/yes.svg" width="16" height="16" alt="Yes"> Wayland layer-shell | <img src="assets/yes.svg" width="16" height="16" alt="Yes"> minimize / restore |
+| Sway and other wlroots compositors | <img src="assets/yes.svg" width="16" height="16" alt="Yes"> Wayland layer-shell | <img src="assets/no.svg" width="16" height="16" alt="No"> |
+| GNOME | <img src="assets/yes.svg" width="16" height="16" alt="Yes"> through XWayland | <img src="assets/no.svg" width="16" height="16" alt="No"> |
+| X11 sessions | <img src="assets/yes.svg" width="16" height="16" alt="Yes"> | <img src="assets/no.svg" width="16" height="16" alt="No"> |
 
 Known limitations:
 
@@ -177,11 +178,6 @@ cargo run -- show heureux
 SLIME_SAMA_BACKEND=x11 cargo run -- desktop
 ```
 
-## Disclaimer
-
-slime-sama is an unofficial fan project, not affiliated with or endorsed by the rights holders of
-*That Time I Got Reincarnated as a Slime*. No copyrighted artwork is distributed with this repository.
-
 ## License
 
-[MIT](LICENSE) — source code only.
+[MIT](LICENSE)
